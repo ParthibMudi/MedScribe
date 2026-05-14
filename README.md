@@ -16,7 +16,7 @@ Frontend (React)
      ↓
 Backend (FastAPI)
      ↓
-AI Layer (Whisper + LLM via Ollama / Gemini)
+AI Layer (Whisper + LLM API)
      ↓
 Database (MongoDB) + Image Storage (Cloudinary)
 ```
